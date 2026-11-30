@@ -48,3 +48,4 @@
 {"time": "2026-11-30T18:00:57+00:00", "kind": "signal", "symbol": "NVDA", "sentiment": 0.1, "confidence": 0.2, "reason": "הרחבת שיתוף הפעולה עם Serve Robotics חיובית, אך בעלת השפעה מהותית זניחה על חברה בסדר גודל של אנבידיה.", "headlines": ["Serve Robotics Expands Collaboration with NVIDIA"], "model": "gemini-3.8-flash"}
 {"time": "2026-11-30T18:10:38+00:00", "kind": "run", "equity": 99999.44, "daily_pl": 0.0, "cash": 99999.44, "exposure": 0, "positions": [], "trades_today": 0, "minutes_to_close": 169}
 {"time": "2026-11-30T18:20:38+00:00", "kind": "run", "equity": 99999.44, "daily_pl": 0.0, "cash": 99999.44, "exposure": 0, "positions": [], "trades_today": 0, "minutes_to_close": 159}
+{"time": "2026-11-30T18:30:38+00:00", "kind": "run", "equity": 99999.44, "daily_pl": 0.0, "cash": 99999.44, "exposure": 0, "positions": [], "trades_today": 0, "minutes_to_close": 149}
