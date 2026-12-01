@@ -88,3 +88,5 @@
 {"time": "2026-12-01T19:41:18+00:00", "kind": "run", "equity": 99999.44, "daily_pl": 0.0, "cash": 99999.44, "exposure": 0, "positions": [], "trades_today": 0, "minutes_to_close": 79}
 {"time": "2026-12-01T19:51:18+00:00", "kind": "run", "equity": 99999.44, "daily_pl": 0.0, "cash": 99999.44, "exposure": 0, "positions": [], "trades_today": 0, "minutes_to_close": 69}
 {"time": "2026-12-01T20:01:18+00:00", "kind": "run", "equity": 99999.44, "daily_pl": 0.0, "cash": 99999.44, "exposure": 0, "positions": [], "trades_today": 0, "minutes_to_close": 59}
+{"time": "2026-12-01T20:11:18+00:00", "kind": "run", "equity": 99999.44, "daily_pl": 0.0, "cash": 99999.44, "exposure": 0, "positions": [], "trades_today": 0, "minutes_to_close": 49}
+{"time": "2026-12-01T20:11:32+00:00", "kind": "signal", "symbol": "NFLX", "sentiment": -0.05, "confidence": 0.15, "reason": "בקשה רגולטורית מפקיסטן לחסימת תכנים הודיים בעלת השפעה מהותית זניחה ביותר על מניית החברה.", "headlines": ["Pakistan Telecommunication Authority Requests Netflix to Block Indian Content"], "model": "gemini-3.8-flash"}
