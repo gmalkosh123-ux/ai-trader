@@ -78,3 +78,4 @@
 {"time": "2026-12-01T18:01:24+00:00", "kind": "signal", "symbol": "BAC", "sentiment": 0.0, "confidence": 0.2, "reason": "התחייבות לתרומה פילנתרופית בהיקף 15 מיליון דולר, ללא השפעה מהותית על מניית הבנק.", "headlines": ["Bank of America Announces $15 Million Commitment to (RED)"], "model": "gemini-3.8-flash"}
 {"time": "2026-12-01T18:11:18+00:00", "kind": "run", "equity": 99999.44, "daily_pl": 0.0, "cash": 99999.44, "exposure": 0, "positions": [], "trades_today": 0, "minutes_to_close": 169}
 {"time": "2026-12-01T18:21:18+00:00", "kind": "run", "equity": 99999.44, "daily_pl": 0.0, "cash": 99999.44, "exposure": 0, "positions": [], "trades_today": 0, "minutes_to_close": 159}
+{"time": "2026-12-01T18:31:18+00:00", "kind": "run", "equity": 99999.44, "daily_pl": 0.0, "cash": 99999.44, "exposure": 0, "positions": [], "trades_today": 0, "minutes_to_close": 149}
