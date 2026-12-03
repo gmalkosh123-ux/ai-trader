@@ -63,3 +63,4 @@
 {"time": "2026-12-03T20:27:55+00:00", "kind": "signal", "symbol": "SOFI", "sentiment": -0.25, "confidence": 0.35, "reason": "גולדמן זאקס הורידה את מחיר היעד למניה תוך שמירה על דירוג 'החזק'.", "headlines": ["Goldman Sachs Maintains SoFi Technologies With Hold Rating, Cuts Target Price to $16"], "model": "gemini-3.8-flash"}
 {"time": "2026-12-03T20:37:50+00:00", "kind": "run", "equity": 99999.44, "daily_pl": 0.0, "cash": 99999.44, "exposure": 0, "positions": [], "trades_today": 0, "minutes_to_close": 22}
 {"time": "2026-12-03T20:47:50+00:00", "kind": "run", "equity": 99999.44, "daily_pl": 0.0, "cash": 99999.44, "exposure": 0, "positions": [], "trades_today": 0, "minutes_to_close": 12}
+{"time": "2026-12-03T20:57:50+00:00", "kind": "run", "equity": 99999.44, "daily_pl": 0.0, "cash": 99999.44, "exposure": 0, "positions": [], "trades_today": 0, "minutes_to_close": 2}
