@@ -20,3 +20,4 @@
 {"time": "2026-12-03T17:57:50+00:00", "kind": "run", "equity": 99999.44, "daily_pl": 0.0, "cash": 99999.44, "exposure": 0, "positions": [], "trades_today": 0, "minutes_to_close": 182}
 {"time": "2026-12-03T17:58:01+00:00", "kind": "signal", "symbol": "BAC", "sentiment": 0.0, "confidence": 0.1, "reason": "הכרזה שגרתית על דיבידנד עבור תעודת פיקדון קנדית (CDR), ללא השפעה מהותית על המסחר התוך-יומי.", "headlines": ["Bank of America CDR (CAD Hedged) Declares Dividend"], "model": "gemini-3.8-flash"}
 {"time": "2026-12-03T18:07:50+00:00", "kind": "run", "equity": 99999.44, "daily_pl": 0.0, "cash": 99999.44, "exposure": 0, "positions": [], "trades_today": 0, "minutes_to_close": 172}
+{"time": "2026-12-03T18:17:50+00:00", "kind": "run", "equity": 99999.44, "daily_pl": 0.0, "cash": 99999.44, "exposure": 0, "positions": [], "trades_today": 0, "minutes_to_close": 162}
