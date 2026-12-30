@@ -3,3 +3,4 @@
 {"time": "2026-12-30T20:20:22+00:00", "kind": "run", "equity": 99999.44, "daily_pl": 0.0, "cash": 99999.44, "exposure": 0, "positions": [], "trades_today": 0, "minutes_to_close": 40}
 {"time": "2026-12-30T20:20:29+00:00", "kind": "signal", "symbol": "UBER", "sentiment": 0.25, "confidence": 0.45, "reason": "הרחבת שותפות המשלוחים עם רשת המסעדות Darden מהווה חדשות חיוביות מתונות לפעילות Uber Eats.", "headlines": ["Darden Restaurants Expands Food Delivery Partnership with Uber"], "model": "gemini-3.8-flash"}
 {"time": "2026-12-30T20:30:22+00:00", "kind": "run", "equity": 99999.44, "daily_pl": 0.0, "cash": 99999.44, "exposure": 0, "positions": [], "trades_today": 0, "minutes_to_close": 30}
+{"time": "2026-12-30T20:40:22+00:00", "kind": "run", "equity": 99999.44, "daily_pl": 0.0, "cash": 99999.44, "exposure": 0, "positions": [], "trades_today": 0, "minutes_to_close": 20}
